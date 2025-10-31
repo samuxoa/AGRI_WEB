@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Tomato",
+    "image": "images/tomato.jpg",
+    "temperature": "20-25°C",
+    "humidity": "60-70%",
+    "soil": "Loamy, well-drained",
+    "insecticide": "https://example.com/tomato-insecticide"
+  },
+  {
+    "name": "Potato",
+    "image": "images/potato.jpg",
+    "temperature": "15-20°C",
+    "humidity": "70-80%",
+    "soil": "Sandy loam",
+    "insecticide": "https://example.com/potato-insecticide"
+  },
+  {
+    "name": "Cucumber",
+    "image": "images/cucumber.jpg",
+    "temperature": "22-30°C",
+    "humidity": "60-70%",
+    "soil": "Well-drained sandy loam",
+    "insecticide": "https://example.com/cucumber-insecticide"
+  },
+  {
+    "name": "Lettuce",
+    "image": "images/lettuce.jpg",
+    "temperature": "10-20°C",
+    "humidity": "60-80%",
+    "soil": "Moist fertile loam",
+    "insecticide": "https://example.com/lettuce-insecticide"
+  },
+  {
+    "name": "Carrot",
+    "image": "images/carrot.jpg",
+    "temperature": "15-20°C",
+    "humidity": "60-70%",
+    "soil": "Loose sandy loam",
+    "insecticide": "https://example.com/carrot-insecticide"
+  }
+]
